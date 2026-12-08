@@ -1,0 +1,2 @@
+docker build -t tehtava12 . 
+docker run -p 5001:5001 tehtava12

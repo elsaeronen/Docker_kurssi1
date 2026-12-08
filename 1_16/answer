@@ -1,0 +1,11 @@
+https://roska.vercel.app
+
+Eli tein vercelillä tehtävän.
+Appi ei muuta tee kuin sano hello world sivustolla.
+
+Tosiaan ensin loin tiedoston Dockerfile.vercel, jonne kirjoitin "Apin" koodin ja
+testasin sitä ensin buildaamalla ja runnaamalla imagen.
+ 
+Ensin tietenkin loin tilin verceliin ja latasin vercelin koneelle komennolla npm install -g vercel.
+Sitten kirjauduin käyttäjälle vercel login ja komennolla vercel deploy aloitin serverin. jes.
+
